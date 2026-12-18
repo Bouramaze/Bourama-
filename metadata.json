@@ -1,0 +1,6 @@
+{
+  "name": "BƐNKAN",
+  "description": "Marketplace panafricaine née au Mali — Acheter en confiance, vendre sans frontières.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
